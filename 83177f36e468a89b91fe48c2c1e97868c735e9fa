@@ -1,0 +1,21 @@
+privacy/index.html
+  s_b1e01da7465310::t_55fbda27dd4632 33,42
+support/index.html
+  s_b1e01da7465310::t_55fbda27dd4632 36,49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "83177f36e468a89b91fe48c2c1e97868c735e9fa",
+  "prompts": {},
+  "sessions": {
+    "s_b1e01da7465310": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0b478-f70c-7952-aaea-c7d50c574646",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "belindacpp <45474309+belindacpp@users.noreply.github.com>"
+    }
+  }
+}
